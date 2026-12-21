@@ -13,7 +13,18 @@
           "value": "meridian-finance-site.vercel.app"
         }
       ],
-      "destination": "https://zellij-app.vercel.app/:path*",
+      "destination": "https://www.zellij.io/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "zellij-app.vercel.app"
+        }
+      ],
+      "destination": "https://www.zellij.io/:path*",
       "permanent": true
     }
   ],
