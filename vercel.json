@@ -16,5 +16,16 @@
       "destination": "https://zellij-app.vercel.app/:path*",
       "permanent": true
     }
+  ],
+  "headers": [
+    {
+      "source": "/appstore/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "https://appstoreconnect.apple.com"
+        }
+      ]
+    }
   ]
 }
