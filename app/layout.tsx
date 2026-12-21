@@ -2,8 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { Newsreader, Nunito } from "next/font/google";
 import "./globals.css";
 
-/** Canonical production URL — set your Vercel project name to `meridian` (see README). */
-const siteUrl = "https://meridian-finance-site.vercel.app";
+/** Canonical production URL (Vercel project domain). */
+const siteUrl = "https://zellij-app.vercel.app";
 
 /** Rounded UI — parallels SF Rounded in the app (lists, body, buttons). */
 const nunito = Nunito({
