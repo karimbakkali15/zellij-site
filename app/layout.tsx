@@ -21,7 +21,7 @@ const newsreader = Newsreader({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Meridian | AI-Powered Finance",
+  title: "Zellij | AI-Powered Finance",
   description:
     "Track spending, set budgets, and get personalised AI guidance. Connect your bank with open banking and stay in control with a calm, premium experience.",
   alternates: { canonical: "/" },
@@ -29,14 +29,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_GB",
     url: siteUrl,
-    siteName: "Meridian",
-    title: "Meridian | AI-Powered Finance",
+    siteName: "Zellij",
+    title: "Zellij | AI-Powered Finance",
     description:
       "Track spending, set budgets, and get personalised AI guidance. Connect your bank with open banking.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Meridian | AI-Powered Finance",
+    title: "Zellij | AI-Powered Finance",
     description:
       "Track spending, set budgets, and get personalised AI guidance. Connect your bank with open banking.",
   },

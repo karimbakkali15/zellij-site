@@ -24,9 +24,9 @@ export function Hero() {
         <div className="relative text-center lg:text-left flex-1">
           <div className="inline-flex flex-row items-center gap-3 px-5 py-2.5 rounded-full border mb-6 sm:mb-8 backdrop-blur-xl bg-black/40 border-white/[0.12] shadow-[0_0_40px_rgba(51,115,250,0.15)] max-w-full">
             <span className="relative inline-flex w-8 h-8 shrink-0 rounded-full overflow-hidden ring-1 ring-[#e0c78c]/25 shadow-lg shadow-black/40">
-              <Image src="/app-icon.png" alt="Meridian app icon" fill className="object-cover" sizes="28px" />
+              <Image src="/app-icon.png" alt="Zellij app icon" fill className="object-cover" sizes="28px" />
             </span>
-            <span className="type-meta-caps text-white/80 whitespace-nowrap">Meridian · App</span>
+            <span className="type-meta-caps text-white/80 whitespace-nowrap">Zellij · App</span>
           </div>
 
           <AnimatedHeading
@@ -71,7 +71,7 @@ export function Hero() {
             <div className="absolute inset-0 rounded-[40px] border border-white/10 bg-black/50 shadow-2xl shadow-black/70 ring-1 ring-[#e0c78c]/10 overflow-hidden">
               <Image
                 src="/screenshots/home.png"
-                alt="Meridian home screen"
+                alt="Zellij home screen"
                 fill
                 className="object-cover"
                 sizes="260px"

@@ -21,10 +21,10 @@ export function Header() {
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="flex min-w-0 shrink items-center gap-2.5">
             <span className="relative inline-flex h-7 w-7 shrink-0 rounded-xl overflow-hidden ring-1 ring-white/10">
-              <Image src="/app-icon.png" alt="Meridian app icon" fill className="object-cover" sizes="28px" />
+              <Image src="/app-icon.png" alt="Zellij app icon" fill className="object-cover" sizes="28px" />
             </span>
             <span className="font-serif text-lg font-semibold tracking-tight text-foreground whitespace-nowrap">
-              Meridian
+              Zellij
             </span>
           </Link>
 

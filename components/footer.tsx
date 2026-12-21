@@ -9,9 +9,9 @@ export function Footer() {
           <div className="col-span-2 md:col-span-1">
             <Link href="/" className="flex items-center gap-2.5 mb-4">
               <span className="relative inline-flex w-9 h-9 rounded-xl overflow-hidden ring-1 ring-white/10">
-                <Image src="/app-icon.png" alt="Meridian" fill className="object-cover" sizes="36px" />
+                <Image src="/app-icon.png" alt="Zellij" fill className="object-cover" sizes="36px" />
               </span>
-              <span className="font-serif font-semibold text-lg tracking-tight text-foreground">Meridian</span>
+              <span className="font-serif font-semibold text-lg tracking-tight text-foreground">Zellij</span>
             </Link>
             <p className="font-sans text-sm text-muted-foreground leading-relaxed">
               Calm, intelligent finance — bank connections, budgets, and AI that respects your data.
@@ -79,7 +79,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-white/[0.06] pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p className="text-sm text-muted-foreground">&copy; 2026 Meridian. All rights reserved.</p>
+          <p className="text-sm text-muted-foreground">&copy; 2026 Zellij. All rights reserved.</p>
         </div>
       </div>
     </footer>

@@ -20,22 +20,22 @@ const plans = [
   },
   {
     name: "Pro Monthly",
-    price: "£9.99",
+    price: "£5.99",
     period: "per month",
-    description: "Full Meridian experience, unlocked.",
+    description: "Full Zellij experience, unlocked.",
     features: [
       "Everything in Free",
       "Unlimited AI conversations",
       "Unlimited budgets & bank links",
       "AI budget tools",
-      "7-day free trial",
+      "Cancel any time",
     ],
-    cta: "Start free trial",
+    cta: "Get Pro",
     popular: true,
   },
   {
     name: "Pro Annual",
-    price: "£99.99",
+    price: "£44.99",
     period: "per year",
     description: "Best value — save vs paying monthly.",
     features: ["Everything in Pro Monthly", "One payment for the year", "7-day trial included", "Best value"],
@@ -53,7 +53,7 @@ export function Pricing() {
             Simple pricing
           </h2>
           <p className="font-sans text-lg text-muted-foreground max-w-2xl mx-auto text-pretty leading-relaxed">
-            Start free. Upgrade when Meridian has{" "}
+            Start free. Upgrade when Zellij has{" "}
             <span className="text-[#e0c78c] font-medium">earned a place</span> in your routine.
           </p>
         </div>

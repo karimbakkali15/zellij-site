@@ -2,7 +2,7 @@ import { Star } from "lucide-react";
 
 const testimonials = [
   {
-    quote: "Meridian changed how I think about saving. The UI feels premium and the insights actually match my spending.",
+    quote: "Zellij changed how I think about saving. The UI feels premium and the insights actually match my spending.",
     author: "Sarah Chen",
     role: "Product designer",
     avatar: "SC",

@@ -18,7 +18,7 @@ function PhoneFrame({ src, alt }: { src: string; alt: string }) {
   return (
     <div className="relative mx-auto shrink-0" style={{ width: 270, height: 555 }}>
       <div className="absolute inset-0 rounded-[40px] border-[3px] border-white/10 bg-black shadow-2xl shadow-black/60 ring-1 ring-white/[0.05] overflow-hidden">
-        <Image src={src} alt={`Meridian — ${alt}`} fill className="object-cover object-top" sizes="270px" priority />
+        <Image src={src} alt={`Zellij — ${alt}`} fill className="object-cover object-top" sizes="270px" priority />
       </div>
     </div>
   );

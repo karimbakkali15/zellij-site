@@ -13,13 +13,13 @@ export function CTA() {
 
           <div className="relative">
             <div className="relative w-14 h-14 mx-auto mb-6 rounded-2xl overflow-hidden ring-1 ring-white/15 shadow-lg shadow-black/40">
-              <Image src="/app-icon.png" alt="Meridian" fill className="object-cover" sizes="56px" />
+              <Image src="/app-icon.png" alt="Zellij" fill className="object-cover" sizes="56px" />
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-foreground mb-4 text-balance">
               Ready for calmer money days?
             </h2>
             <p className="font-sans text-lg text-muted-foreground mb-8 max-w-2xl mx-auto text-pretty leading-relaxed">
-              Download Meridian and run your finances with{" "}
+              Download Zellij and run your finances with{" "}
               <span className="text-[#e0c78c] font-medium">clarity</span> — tracking, saving, and AI that fits a{" "}
               <span className="text-[#e0c78c] font-medium">premium</span> workflow.
             </p>

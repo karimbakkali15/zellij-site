@@ -8,12 +8,12 @@ const faqs = [
   {
     question: "Is my financial data secure?",
     answer:
-      "Yes. Bank connections use Tink, a regulated open banking provider. Sensitive tokens live in your device Keychain, and traffic is encrypted with HTTPS. We never see your bank login credentials.",
+      "Yes. Bank connections use Plaid, an FCA-authorised open banking provider. Access is read-only and all traffic is encrypted with HTTPS. We never see your bank login credentials.",
   },
   {
-    question: "How does Meridian connect to my bank?",
+    question: "How does Zellij connect to my bank?",
     answer:
-      "You authenticate directly with your bank through Tink’s secure flow. Meridian does not store your banking password.",
+      "You authenticate directly with your bank through Plaid’s secure flow. Zellij does not store your banking password.",
   },
   {
     question: "What can the AI assistant do?",
@@ -23,7 +23,7 @@ const faqs = [
   {
     question: "Can I cancel my subscription anytime?",
     answer:
-      "Yes. Pro includes a trial where applicable. Cancel in Settings → Apple ID → Subscriptions → Meridian. Paid time remains active until the period ends.",
+      "Yes. Pro includes a trial where applicable. Cancel in Settings → Apple ID → Subscriptions → Zellij. Paid time remains active until the period ends.",
   },
   {
     question: "How do I delete my account and data?",
@@ -33,7 +33,7 @@ const faqs = [
   {
     question: "Which banks are supported?",
     answer:
-      "Most major UK banks via Tink — including Barclays, HSBC, Lloyds, NatWest, Santander, Monzo, Starling, and many others.",
+      "Most major UK banks via Plaid — including Barclays, HSBC, Lloyds, NatWest, Santander, Monzo, Starling, and many others.",
   },
 ];
 
@@ -48,7 +48,7 @@ export function FAQ() {
             Frequently asked questions
           </h2>
           <p className="font-sans text-lg text-muted-foreground text-pretty leading-relaxed">
-            Straight answers about <span className="text-[#e0c78c] font-medium">Meridian</span>.
+            Straight answers about <span className="text-[#e0c78c] font-medium">Zellij</span>.
           </p>
         </div>
 
