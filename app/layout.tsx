@@ -3,7 +3,7 @@ import { Sora } from "next/font/google";
 import "./globals.css";
 
 /** Canonical production URL (Vercel project domain). */
-const siteUrl = "https://zellij-app.vercel.app";
+const siteUrl = "https://www.zellij.io";
 
 const sora = Sora({
   subsets: ["latin"],
