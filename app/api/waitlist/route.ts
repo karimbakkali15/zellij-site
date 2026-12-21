@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { sendWelcome } from "./welcome";
 
 // Public anon key (the same one shipped in the iOS app). It can only call join_waitlist.
 const SUPABASE_URL = "https://vcskhfefpznwsvmolcze.supabase.co";
@@ -49,5 +50,6 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Something went wrong. Please try again." }, { status: 500 });
   }
   const added = (await res.json()) === true;
+  if (added) await sendWelcome(email);
   return NextResponse.json({ ok: true, alreadyJoined: !added });
 }
