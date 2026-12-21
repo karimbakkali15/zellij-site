@@ -1,49 +1,43 @@
 import type { Metadata, Viewport } from "next";
-import { Newsreader, Nunito } from "next/font/google";
+import { Sora } from "next/font/google";
 import "./globals.css";
 
 /** Canonical production URL (Vercel project domain). */
 const siteUrl = "https://zellij-app.vercel.app";
 
-/** Rounded UI — parallels SF Rounded in the app (lists, body, buttons). */
-const nunito = Nunito({
+const sora = Sora({
   subsets: ["latin"],
-  variable: "--font-ui",
-  weight: ["400", "500", "600", "700"],
+  variable: "--font-sora",
+  weight: ["400", "600", "700", "800"],
 });
 
-/** Display serif — parallels SF Serif / New York for hero & section titles. */
-const newsreader = Newsreader({
-  subsets: ["latin"],
-  variable: "--font-display",
-  weight: ["400", "500", "600", "700"],
-});
+const description =
+  "Zellij is an AI money assistant for the UK. Connect your bank accounts and ask anything about your spending, bills, budgets and net worth.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Zellij | AI-Powered Finance",
-  description:
-    "Track spending, set budgets, and get personalised AI guidance. Connect your bank with open banking and stay in control with a calm, premium experience.",
+  title: "Zellij: AI money assistant",
+  description,
   alternates: { canonical: "/" },
+  icons: { icon: "/app-icon.png", apple: "/app-icon.png" },
   openGraph: {
     type: "website",
     locale: "en_GB",
     url: siteUrl,
     siteName: "Zellij",
-    title: "Zellij | AI-Powered Finance",
-    description:
-      "Track spending, set budgets, and get personalised AI guidance. Connect your bank with open banking.",
+    title: "Zellij: Ask your money anything",
+    description,
+    images: [{ url: "/appstore/1-ask.png", width: 1320, height: 2868, alt: "Zellij: Ask your money anything" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zellij | AI-Powered Finance",
-    description:
-      "Track spending, set budgets, and get personalised AI guidance. Connect your bank with open banking.",
+    title: "Zellij: Ask your money anything",
+    description,
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#080f24",
+  themeColor: "#0D1A33",
 };
 
 export default function RootLayout({
@@ -52,8 +46,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${nunito.variable} ${newsreader.variable}`}>
-      <body className="font-sans antialiased">{children}</body>
+    <html lang="en-GB" className={sora.variable}>
+      <body className="antialiased">{children}</body>
     </html>
   );
 }
