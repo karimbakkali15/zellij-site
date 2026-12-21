@@ -1,4 +1,5 @@
 import Image from "next/image";
+import WaitlistForm from "@/components/WaitlistForm";
 
 /** Flip to true once Apple approves version 1.0. */
 const LIVE = false;
@@ -87,6 +88,9 @@ export default function Home() {
             <a href="#pricing" className="hover:text-white">Pricing</a>
             <a href="#faq" className="hover:text-white">FAQ</a>
           </nav>
+          {!LIVE && (
+            <a href="#waitlist" className="rounded-full bg-[#E0A93B] px-4 py-2 text-sm font-semibold text-[#0D1A33] hover:bg-[#EDBB55]">Join waitlist</a>
+          )}
         </div>
       </header>
 
@@ -108,10 +112,16 @@ export default function Home() {
                 Zellij connects your UK bank accounts and answers questions from your own spending, bills and budgets.
                 Every piece of your money, finally in one place.
               </p>
-              <div className="mt-9 flex flex-wrap items-center gap-4">
-                <StoreButton />
-                <a href="#pricing" className="text-sm font-semibold text-[#E0A93B] hover:underline">Free to start. See pricing</a>
-              </div>
+              {LIVE ? (
+                <div className="mt-9 flex flex-wrap items-center gap-4">
+                  <StoreButton />
+                  <a href="#pricing" className="text-sm font-semibold text-[#E0A93B] hover:underline">Free to start. See pricing</a>
+                </div>
+              ) : (
+                <div id="waitlist" className="mt-9 scroll-mt-24">
+                  <WaitlistForm source="hero" />
+                </div>
+              )}
             </div>
             <div className="relative mx-auto w-full max-w-[360px]">
               <div className="rounded-[52px] bg-[#05070D] p-2.5 shadow-[0_40px_90px_rgba(0,0,0,0.5)] ring-1 ring-white/10">
@@ -205,7 +215,7 @@ export default function Home() {
               <Star className="h-16 w-16 flex-none" fill={NAVY} z={false} />
               <h2 className="text-[clamp(1.8rem,3.5vw,2.6rem)] font-extrabold leading-tight tracking-[-0.04em]">Put the last piece in place.</h2>
             </div>
-            <StoreButton dark />
+            {LIVE ? <StoreButton dark /> : <WaitlistForm dark source="footer-cta" />}
           </div>
         </section>
       </main>
